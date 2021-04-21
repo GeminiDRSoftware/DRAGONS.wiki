@@ -1,0 +1,9 @@
+== Tile amps early ==
+Tile amps per array early on instead of keeping them all separated until the mosaic step. 
+
+The amps need to be separated for bias correction, overscan correction, noise calculation, conversion to electrons (apply gain).  After that it would be more useful to have the amps tiled per CCD, eg. for GMOS.
+
+* What are the advantages?
+* What are the implications?
+* Any relevant background/historical information?
+* Suggestions for primitive and new recipes if we were to do this?
