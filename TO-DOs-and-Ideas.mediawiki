@@ -7,3 +7,26 @@ The amps need to be separated for bias correction, overscan correction, noise ca
 * What are the implications?
 * Any relevant background/historical information?
 * Suggestions for primitive and new recipes if we were to do this?
+
+
+== Add BPM support to archive and calibration manager ==
+The idea is to remove the static BPMs from the DRAGONS code base and move them to the archive.  This would require adding BPM association rules to the archive code (and therefore to GeminiCalMgr).  
+
+* What are the advantages?
+** Much smaller code base.  The GMOS BPMs are huge and will just continue to multiply.
+** With association rules, it would be easier to select the most appropriate BPM, especially for those Hamamatsu CCDs with artifacts that change frequently.
+** Nicer user experience for user-created BPMs, like for NIRI.  The BPM is created, then added to the calibration DB, and automatically associated instead of having to be specified on the command line.   This is raises the issue of what to do when there's a user and a static BPM available.
+** ...
+
+* What are the implications?
+** What do to with the association when there's a static and a user BPM available?
+** Requires new version and deployment of the public archive.
+** Requires new conda package for GeminiCalMgr.
+
+* Any relevant background/historical information?
+** ...
+
+* Description of the work:
+** New `getBPM` and `storeBPM` (?) primitives
+** New calibration association rules.
+** ...
