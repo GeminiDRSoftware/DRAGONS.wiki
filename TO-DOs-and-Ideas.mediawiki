@@ -30,3 +30,15 @@ The idea is to remove the static BPMs from the DRAGONS code base and move them t
 ** New `getBPM` and `storeBPM` (?) primitives
 ** New calibration association rules.
 ** ...
+
+== Permit separate reduction of GMOS CCDs ==
+The different QEs and color terms of the GMOS CCDs mean that combining mosaicked data can affect the photometry because the same source can have different count rates on different CCDs. There is no solution to this problem but treating each CCD as a separate image will preserve the photometric accuracy. The existing recipe for bias, flat, and fringe correction is probably OK (we need to think about whether the flatfield normalization is correct for this method, which might also depend on whether photometric standards are taken for each CCD).
+
+There are two possible reduction paths:
+# If absolute astrometry is not required, then the WCS of CCDs 1 and 3 needs to be constructed from the WCS of CCD2 and the geometry
+# If absolute astrometry is required, then either:
+## the astrometry can be derived from CCD2 alone and option (1) performed
+## the data can be mosaicked and then the WCS for each CCD determined
+
+We also need:
+* A primitive to split a multi-slice AstroData into multiple single-slice AstroData objects (probably also useful for spectroscopic data where multiple spectra are in a single AD)
