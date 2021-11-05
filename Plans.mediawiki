@@ -1,18 +1,18 @@
 = Release Plans =
 
-== Version 3.0 (planned for second half of 2021) ==
-The 3.0 series will be offering support to reduce GMOS Longslit in '''quicklook''' mode.  "Quicklook" means that the results will likely be really close to publishable, ie. "science quality" but the software has not yet been fully vetted for science.  Also, there are steps and features needed to reach science quality that are not yet available.
+== Version 3.0.0 - Released October 2021 ==
+The 3.0 series offers support to reduce GMOS Longslit in '''quicklook''' mode.  "Quicklook" means that the results will likely be really close to publishable, ie. "science quality" but the software has not yet been fully vetted for science.  Also, there are steps and features needed to reach science quality that are not yet available.
 
 This series continues to provide science quality support for the reduction of imaging data from GMOS, NIRI, F2, GSAOI, and GNIRS.
 
-'''Status''': Development completed.  Operations support related to this version almost completed.  Testing upcoming.
+'''Status''': Released.  A patch release is in the works.
 
-== Version 3.1 ==
+== Version 3.1 (planned for second half of 2022) ==
 The 3.1 series will be offering science quality support for the reduction of GMOS Longslit data.  This will include additional corrections and processing over the 3.0 series and interactive tools to optimize the reduction of spectroscopic data.
 
 This series continues to provide science quality support for the reduction of imaging data from GMOS, NIRI, F2, GSAOI, and GNIRS.
 
-'''Status''': Development on-going.  Current focus on the interactive tools.
+'''Status''': Development completed.  Current focus on the science verification.
 
 = Upcoming Support =
 The next phase will focus on near-infrared longslit reduction.
