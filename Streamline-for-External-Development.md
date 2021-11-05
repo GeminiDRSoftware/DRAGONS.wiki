@@ -1,0 +1,15 @@
+# Purpose
+
+We will collect here notes regarding the streamlining of DRAGONS to help with the development and usage of external packages.  This will help Gemini with the development of DR software for new instruments which is done by external teams.  It will also allow anyone from any telescope to develop using the DRAGONS infrastructure and generic primitives.  Finally, if the US-ELTP decides to adopt DRAGONS, the work described here will facilitate the process of getting the TMT and GMT pipeline developed for or converted  to DRAGONS.
+
+# Preliminary list of issues to resolve
+
+* Move `geminidr/core` to its own `...dr` package.  People shouldn't have to import `geminidr` to use generic core primitives. 
+* Is there anything in `gemini_instruments` that is generic and that would need to be taken out into its own `..._instruments` package?
+* We need to clean up `gempy` and split what's generic, what's needed by `recipe_system`, what's specific to Gemini.
+* `recipe_system` is not Gemini-free.  I (KL) vaguely remember some strange dependencies pointing back to `geminidr` or `gempy`.
+* The gemini_calmgr needs to be in it's own public repo rather in the private archive repo.  This split has been done and will be used for v3.1.   The next step is to move those repos from gitlab to github.  (Maybe do that closer to release of v3.1 after a fair bit of testing has been done.)
+* If we are to offer gemini_calmgr to other telescopes we have to allow for the rules to be added as a plugin.  We can't possibly just keep adding everyone's rules for random instruments.  Also, remember that the archive uses gemini_calmgr, so we need to keep it clean.
+* A rebranding of `gemini_calmgr` might be in order once we've figured out the plugin system.  (`dragons_calmgr` or something else without dragons or gemini.)
+
+All of the points above need to be documented.
