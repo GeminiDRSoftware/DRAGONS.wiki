@@ -4,6 +4,7 @@ We will collect here notes regarding the streamlining of DRAGONS to help with th
 
 # Preliminary list of issues to resolve
 
+* Split `AstroData` into its own package.
 * Move `geminidr/core` to its own `...dr` package.  People shouldn't have to import `geminidr` to use generic core primitives. 
 * Is there anything in `gemini_instruments` that is generic and that would need to be taken out into its own `..._instruments` package?
 * We need to clean up `gempy` and split what's generic, what's needed by `recipe_system`, what's specific to Gemini.
