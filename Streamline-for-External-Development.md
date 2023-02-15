@@ -11,5 +11,7 @@ We will collect here notes regarding the streamlining of DRAGONS to help with th
 * The gemini_calmgr needs to be in it's own public repo rather in the private archive repo.  This split has been done and will be used for v3.1.   The next step is to move those repos from gitlab to github.  (Maybe do that closer to release of v3.1 after a fair bit of testing has been done.)
 * If we are to offer gemini_calmgr to other telescopes we have to allow for the rules to be added as a plugin.  We can't possibly just keep adding everyone's rules for random instruments.  Also, remember that the archive uses gemini_calmgr, so we need to keep it clean.
 * A rebranding of `gemini_calmgr` might be in order once we've figured out the plugin system.  (`dragons_calmgr` or something else without dragons or gemini.)
+* calibration rules should be added as third-party, per instrument, per observatory, whatever.  It shouldn't be that one needs to fork gemini_calmgr or the archive code to add their rules.
+* `dragonsrc` should be used to tell the system which third-party packages to use of the cal rules, the `*_instruments`, and the `*dr` packages.  Right now they need to use `--adpkg` and `--drpkg` on the `reduce` command line, that could easily be replaced with lines in the config file.
 
 All of the points above need to be documented.
