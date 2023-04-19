@@ -19,3 +19,12 @@ Items in **bold** should be considered priority as they will help remove circula
 * **`dragonsrc` should be used to tell the system which third-party packages to use of the cal rules, the `*_instruments`, and the `*dr` packages.  Right now they need to use `--adpkg` and `--drpkg` on the `reduce` command line, that could easily be replaced with lines in the config file.**
 
 All of the points above need to be documented.
+
+# Documentation
+
+* Document how streams work.
+* Document the decorators, what they do, when they should be used
+   * for astrodata tags and descriptors  (eg. which descriptors need to use the @return_list decorator)
+   * for primitives
+   * for tests
+* Document which descriptors are used in which primitives, actually, document the primitives...
