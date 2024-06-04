@@ -19,6 +19,7 @@ Items in **bold** should be considered priority as they will help remove circula
   * calibration rules should be added as third-party, per instrument, per observatory, whatever.  It shouldn't be that one needs to fork gemini_calmgr or the archive code to add their rules.
 * **`dragonsrc` should be used to tell the system which third-party packages to use of the cal rules, the `*_instruments`, and the `*dr` packages.  Right now they need to use `--adpkg` and `--drpkg` on the `reduce` command line, that could easily be replaced with lines in the config file.**
 * rebranding when each elements are distributed on their own :  `recipe_system` -> `dragons`; `geminidr` -> `gemini_dragons`; `gemini_instruments` -> `gemini_astrodata`; `geminidr/core` -> `core_dragons`.
+* `gemini_calmgr` is required to `-r display` an image.  Probably because it will try to get a BPM but the calmgr should be somewhat optional (in general) since it is possible to add the calibrations on the command line.  
 
 All of the points above need to be documented.
 
